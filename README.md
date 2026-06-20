@@ -202,6 +202,33 @@ The planner maintains two internal states for adaptive behavior:
 
 This implements a **search-then-track** behavior: first expand to the maximum distance for searching, then tighten to the minimum distance for tracking.
 
+If you use this work in your research, please cite the following two papers:
+
+```bibtex
+@ARTICLE{QIU11418655,
+  title={MPPI-DWIT: Robust Bearing-Only Target Tracking of Single AUV With Detection Sector Constraints}, 
+  author={Qiu, Shaoxiong and Xu, Hongli and Wang, Junyi and Ru, Jingyu and Zhang, Wenrui and Wang, Jia},
+  journal={IEEE Transactions on Automation Science and Engineering}, 
+  year={2026},
+  volume={23},
+  number={},
+  pages={6175-6189},
+  doi={10.1109/TASE.2026.3669656}
+}
+
+@article{QIU2026123409,
+  title = {Dynamic target tracking and pursuit for single AUV with bearing-only constrained sonar},
+  author = {Shaoxiong Qiu and Hongli Xu and Jingyu Ru and Wenrui Zhang},
+  journal = {Ocean Engineering},
+  volume = {343},
+  pages = {123409},
+  year = {2026},
+  issn = {0029-8018},
+  doi = {https://doi.org/10.1016/j.oceaneng.2025.123409},
+  url = {https://www.sciencedirect.com/science/article/pii/S0029801825030926}
+}
+```
+
 
 # MPPI Torch
 
@@ -406,3 +433,28 @@ cfg = Config(T=10, dt=0.1, num_control_rollouts=1024, seed=1)
 - `distance_i`：当 `reference_distance == max_distance` 时累积的积分项。
 
 这实现了一种 **先搜索、后跟踪** 的行为：先扩展到最大距离进行搜索，再收紧到最小距离进行跟踪。
+
+## 📖 如果您在研究中使用了本工作，请引用以下两篇相关论文：
+
+```bibtex
+@ARTICLE{QIU11418655,
+  title={MPPI-DWIT: Robust Bearing-Only Target Tracking of Single AUV With Detection Sector Constraints}, 
+  author={Qiu, Shaoxiong and Xu, Hongli and Wang, Junyi and Ru, Jingyu and Zhang, Wenrui and Wang, Jia},
+  journal={IEEE Transactions on Automation Science and Engineering}, 
+  year={2026},
+  volume={23},
+  number={},
+  pages={6175-6189},
+  doi={10.1109/TASE.2026.3669656}}
+
+@article{QIU2026123409,
+  title = {Dynamic target tracking and pursuit for single AUV with bearing-only constrained sonar},
+  author = {Shaoxiong Qiu and Hongli Xu and Jingyu Ru and Wenrui Zhang},
+  journal = {Ocean Engineering},
+  volume = {343},
+  pages = {123409},
+  year = {2026},
+  issn = {0029-8018},
+  doi = {https://doi.org/10.1016/j.oceaneng.2025.123409},
+  url = {https://www.sciencedirect.com/science/article/pii/S0029801825030926}}
+```
