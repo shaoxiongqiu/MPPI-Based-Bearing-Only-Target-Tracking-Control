@@ -202,6 +202,10 @@ The planner maintains two internal states for adaptive behavior:
 
 This implements a **search-then-track** behavior: first expand to the maximum distance for searching, then tighten to the minimum distance for tracking.
 
+---
+
+## 📖 Citation
+
 If you use this work in your research, please cite the following two papers:
 
 ```bibtex
@@ -229,6 +233,7 @@ If you use this work in your research, please cite the following two papers:
 }
 ```
 
+---
 
 # MPPI Torch
 
@@ -433,6 +438,8 @@ cfg = Config(T=10, dt=0.1, num_control_rollouts=1024, seed=1)
 - `distance_i`：当 `reference_distance == max_distance` 时累积的积分项。
 
 这实现了一种 **先搜索、后跟踪** 的行为：先扩展到最大距离进行搜索，再收紧到最小距离进行跟踪。
+
+---
 
 ## 📖 如果您在研究中使用了本工作，请引用以下两篇相关论文：
 
