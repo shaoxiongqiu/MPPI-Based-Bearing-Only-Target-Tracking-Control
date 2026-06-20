@@ -1,0 +1,53 @@
+# lauv_params.yaml
+base_parameters:
+  mass: 18.0               # 质量 [kg] (Dynamics模式)
+  inertia_z: 2.1           # 偏航转动惯量 [kg·m²] (Dynamics模式)
+  z_g: 0.01                # 重心位置 [m] (Dynamics模式)
+  W_minus_B: -1.0          # 净浮力 [N] (Dynamics模式)
+
+added_mass:
+  X_u_dot: 1.0             # 前向附加质量 [kg]
+  Y_v_dot: 16.0            # 横向附加质量 [kg]
+  N_r_dot: 0.0             # 偏航附加质量 [kg·m²]
+
+damping_linear:
+  X_u: 2.4                 # 前向线性阻尼 [N·s/m]
+  Y_v: 23.0                # 横向线性阻尼 [N·s/m]
+  N_r: 9.7                 # 偏航线性阻尼 [N·m·s/rad]
+
+damping_nonlinear:
+  X_uu: 2.4                # 前向非线性阻尼 [N·s²/m²]
+  Y_vv: 80.0               # 横向非线性阻尼 [N·s²/m²]
+  N_rr: 9.1                # 偏航非线性阻尼 [N·m·s²/rad²]
+
+coriolis_params:
+  m_v: 34.0                # 等效横向质量 [kg]
+  m_u: 19.0                # 等效前向质量 [kg]
+
+input_limits:
+  min_surge_force: 0.0    # 最小前向推力 [N] (Dynamics模式)
+  max_surge_force: 18.0    # 最大前向推力 [N] (Dynamics模式)
+  min_yaw_moment: -1.5     # 最小偏航力矩 [N·m] (Dynamics模式)
+  max_yaw_moment: 1.5      # 最大偏航力矩 [N·m] (Dynamics模式)
+
+detect_limits:
+  max_bearing_body_abs: 1.047 # 最大探测角度 [rad]
+  min_distance: 50            # 最小探测距离 [m]
+  max_distance: 100.0         # 最大探测距离 [m]
+
+mppi_params:
+  lambda_weight: 0.1       # 控制噪声权重
+  num_opt: 1                 # 优化迭代次数
+  u_std: [8.0, 0.7]          # 控制噪声标准差 [前向推力, 偏航力矩]
+  T: 3                      # 预测时域 [s]
+  dt: 0.1                   # 时间步长 [s]
+  num_control_rollouts: 1000 # 控制序列采样数
+  seed: 1                   # 随机种子
+  stage_cost_weight: [0.0, 0.0, 0.3, 0.2, 0.8]
+  terminal_cost_weight: [10.0, 1.0, 1.0]
+  speed_weight: 0.05
+
+
+
+
+
