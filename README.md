@@ -203,7 +203,7 @@ The planner maintains two internal states for adaptive behavior:
 This implements a **search-then-track** behavior: first expand to the maximum distance for searching, then tighten to the minimum distance for tracking.
 
 
-# MPPI Torch — 核心模块
+# MPPI Torch
 
 面向无人水下航行器目标跟踪控制的模型预测路径积分（Model Predictive Path Integral, MPPI）控制器，基于 PyTorch 实现，并支持 GPU 加速。
 
