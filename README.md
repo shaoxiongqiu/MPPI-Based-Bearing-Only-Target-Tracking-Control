@@ -231,6 +231,18 @@ If you use this work in your research, please cite the following two papers:
   doi = {https://doi.org/10.1016/j.oceaneng.2025.123409},
   url = {https://www.sciencedirect.com/science/article/pii/S0029801825030926}
 }
+
+@article{QIU2026126778,
+title = {TRITON: Robust distributed multi-AUV cooperative bearing-only tracking under false alarms and communication uncertainty},
+journal = {Ocean Engineering},
+volume = {364},
+pages = {126778},
+year = {2026},
+issn = {0029-8018},
+doi = {https://doi.org/10.1016/j.oceaneng.2026.126778},
+url = {https://www.sciencedirect.com/science/article/pii/S0029801826026120},
+author = {Shaoxiong Qiu and Hongli Xu and Jingyu Ru and Wenrui Zhang}
+}
 ```
 
 ---
@@ -464,4 +476,16 @@ cfg = Config(T=10, dt=0.1, num_control_rollouts=1024, seed=1)
   issn = {0029-8018},
   doi = {https://doi.org/10.1016/j.oceaneng.2025.123409},
   url = {https://www.sciencedirect.com/science/article/pii/S0029801825030926}}
+
+@article{QIU2026126778,
+title = {TRITON: Robust distributed multi-AUV cooperative bearing-only tracking under false alarms and communication uncertainty},
+journal = {Ocean Engineering},
+volume = {364},
+pages = {126778},
+year = {2026},
+issn = {0029-8018},
+doi = {https://doi.org/10.1016/j.oceaneng.2026.126778},
+url = {https://www.sciencedirect.com/science/article/pii/S0029801826026120},
+author = {Shaoxiong Qiu and Hongli Xu and Jingyu Ru and Wenrui Zhang}
+}
 ```
