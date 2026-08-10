@@ -464,7 +464,8 @@ cfg = Config(T=10, dt=0.1, num_control_rollouts=1024, seed=1)
   volume={23},
   number={},
   pages={6175-6189},
-  doi={10.1109/TASE.2026.3669656}}
+  doi={10.1109/TASE.2026.3669656}
+}
 
 @article{QIU2026123409,
   title = {Dynamic target tracking and pursuit for single AUV with bearing-only constrained sonar},
@@ -475,7 +476,8 @@ cfg = Config(T=10, dt=0.1, num_control_rollouts=1024, seed=1)
   year = {2026},
   issn = {0029-8018},
   doi = {https://doi.org/10.1016/j.oceaneng.2025.123409},
-  url = {https://www.sciencedirect.com/science/article/pii/S0029801825030926}}
+  url = {https://www.sciencedirect.com/science/article/pii/S0029801825030926}
+}
 
 @article{QIU2026126778,
 title = {TRITON: Robust distributed multi-AUV cooperative bearing-only tracking under false alarms and communication uncertainty},
